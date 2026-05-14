@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html style="margin:0;padding:0;width:__MAP_W__px;height:__MAP_H__px;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__TITLE__</title>
+</head>
+<body style="margin:0;padding:0;width:__MAP_W__px;height:__MAP_H__px;overflow:hidden;background:#e8e8e8;">
+  <!-- Official OSM embed (no Leaflet). JavaFX WebView often breaks Leaflet tile layout; iframe is reliable. -->
+  <iframe title="OpenStreetMap"
+    width="__MAP_W__"
+    height="__MAP_H__"
+    style="border:0;display:block;"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=__MIN_LON__%2C__MIN_LAT__%2C__MAX_LON__%2C__MAX_LAT__&amp;layer=mapnik&amp;marker=__LAT__%2C__LON__">
+  </iframe>
+</body>
+</html>

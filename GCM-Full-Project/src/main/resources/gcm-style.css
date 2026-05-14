@@ -1,0 +1,410 @@
+/* GCM – clean layout, LIGHT theme everywhere */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f3f4f6; /* light gray page background */
+}
+
+/* Top nav (landing) – light */
+.nav-bar {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #e5e7eb);
+    -fx-padding: 14 20;
+    -fx-spacing: 16;
+}
+.nav-bar .label {
+    -fx-text-fill: #111827;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.nav-bar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4b5563;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-background-radius: 6;
+}
+.nav-bar .button:hover {
+    -fx-text-fill: #111827;
+    -fx-background-color: rgba(15,118,210,0.08);
+}
+.nav-bar .button:focused {
+    -fx-text-fill: #2563eb;
+}
+
+/* Customer/Employee header bar – light strip */
+.header-bar {
+    -fx-background-color: linear-gradient(to right, #ffffff, #e5e7eb);
+    -fx-padding: 12 20;
+}
+.header-bar .label {
+    -fx-text-fill: #111827;
+    -fx-font-size: 15px;
+}
+
+/* Sidebar menu (vertical list with arrow) */
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20 0;
+    -fx-spacing: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 2, 0);
+}
+.sidebar-item {
+    -fx-background-color: transparent;
+    -fx-padding: 14 20;
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+    -fx-background-radius: 0;
+    -fx-border-width: 0 0 0 3;
+    -fx-border-color: transparent;
+}
+.sidebar-item:hover {
+    -fx-background-color: #e5e7eb;
+}
+.sidebar-item.selected {
+    -fx-background-color: #dbeafe;
+    -fx-border-color: #2563eb;
+}
+.sidebar-item .label {
+    -fx-text-fill: #111827;
+    -fx-font-size: 14px;
+}
+.sidebar-item.selected .label {
+    -fx-text-fill: #1d4ed8;
+    -fx-font-weight: bold;
+}
+.sidebar-item .arrow {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 12px;
+}
+.sidebar-item.selected .arrow {
+    -fx-text-fill: #2563eb;
+}
+.sidebar-divider {
+    -fx-padding: 8 0;
+}
+.sidebar-divider .line {
+    -fx-background-color: #ecf0f1;
+    -fx-pref-height: 1;
+}
+
+/* Content area */
+.content-panel {
+    -fx-background-color: #ffffff;
+    -fx-padding: 24;
+}
+
+/* Registration split layout */
+.register-layout {
+    -fx-background-color: #f3f4f6;
+}
+.register-left-title {
+    -fx-font-size: 20px;
+    -fx-text-fill: #111827;
+    -fx-font-weight: bold;
+}
+.register-left-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b7280;
+}
+.register-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.16), 18, 0, 0, 8);
+}
+.register-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #b5893b; /* soft gold/bronze */
+}
+.register-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b7280;
+}
+.register-field-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #4b5563;
+}
+.register-input-row {
+    -fx-background-color: #f9fafb;
+    -fx-background-radius: 999;
+    -fx-padding: 4 10 4 10;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 999;
+}
+.register-input-icon {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 13px;
+}
+.primary-cta {
+    -fx-background-color: #1f2937; /* deep navy-ish */
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 999;
+    -fx-padding: 10 18 10 18;
+    -fx-border-color: #d4af37; /* subtle gold border */
+    -fx-border-radius: 999;
+    -fx-font-weight: bold;
+}
+.primary-cta:hover {
+    -fx-background-color: #111827;
+}
+
+/* Buttons */
+.button.primary {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 10 20;
+}
+.button.primary:hover {
+    -fx-background-color: #2980b9;
+}
+.sidebar-item.sign-out .label {
+    -fx-text-fill: #c0392b;
+}
+ .sidebar-item.sign-out:hover {
+    -fx-background-color: #fee2e2;
+}
+.sidebar-item.sign-out:hover .label {
+    -fx-text-fill: #b91c1c;
+}
+.sidebar-item.sign-out.selected {
+    -fx-border-color: #b91c1c;
+}
+.sidebar-item.sign-out .arrow {
+    -fx-text-fill: #b91c1c;
+}
+
+/* Tables (back to light style so employee tables are readable) */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 3);
+}
+.table-view.catalog-table {
+    -fx-font-size: 12px;
+}
+.table-view .column-header {
+    -fx-background-color: linear-gradient(to bottom, #f4f5f7, #e5e7eb);
+    -fx-text-fill: #2b3038;
+    -fx-padding: 10 8;
+}
+.table-row-cell {
+    -fx-background-color: #ffffff;
+}
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+.table-row-cell:odd {
+    -fx-background-color: #f7f8fa;
+}
+.table-row-cell:selected {
+    -fx-background-color: #2b6cb0;
+    -fx-text-fill: #ffffff;
+}
+.table-row-cell .text {
+    /* Make table text fully black for maximum readability */
+    -fx-fill: #000000;
+}
+
+/* Labels in content – make primary text readable (place cards override below) */
+.content-panel .label {
+    -fx-text-fill: #000000;
+}
+
+.content-panel .places-section-heading {
+    -fx-text-fill: #374151;
+}
+.content-panel .catalog-places-hint {
+    -fx-text-fill: #6b7280;
+}
+.content-panel .place-name {
+    -fx-text-fill: #111827;
+}
+.content-panel .place-desc {
+    -fx-text-fill: #4b5563;
+}
+.content-panel .place-category-pill {
+    -fx-text-fill: #4338ca;
+}
+.content-panel .place-access-note {
+    -fx-text-fill: #9ca3af;
+}
+.content-panel .catalog-site-title {
+    -fx-text-fill: #111827;
+}
+.content-panel .catalog-site-subtitle {
+    -fx-text-fill: #6b7280;
+}
+
+/* Lists (sites list, etc.) – light */
+.list-view {
+    -fx-background-color: #ffffff;
+}
+.list-view .list-cell {
+    /* Make sites/cities in lists solid black too */
+    -fx-text-fill: #000000;
+    -fx-font-size: 13px;
+    -fx-padding: 4 8 4 8;
+}
+.list-view .list-cell:even {
+    -fx-background-color: #ffffff;
+}
+.list-view .list-cell:odd {
+    -fx-background-color: #f9fafb;
+}
+.list-view .list-cell:selected {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+/* Catalog: site rows (city → sites) — title + subtitle */
+.catalog-site-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+.catalog-site-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6b7280;
+}
+.list-view .list-cell:selected .catalog-site-title {
+    -fx-text-fill: #ffffff;
+}
+.list-view .list-cell:selected .catalog-site-subtitle {
+    -fx-text-fill: #dbeafe;
+}
+
+.catalog-loose-sep {
+    -fx-padding: 8 0 4 0;
+}
+
+.places-section-heading {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+}
+
+/* Whole catalog page scrolls (city table / sites / places breathe vertically) */
+.catalog-page-scroll {
+    -fx-background-color: #f5f6fa;
+    -fx-background-insets: 0;
+}
+.catalog-page-scroll > .viewport {
+    -fx-background-color: #f5f6fa;
+}
+
+.employee-place-row-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+.employee-place-row-sub {
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #6b7280;
+}
+
+.catalog-places-hint {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b7280;
+}
+
+.place-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 10;
+    -fx-padding: 12 14;
+}
+.place-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+.place-category-pill {
+    -fx-background-color: #eef2ff;
+    -fx-background-radius: 999;
+    -fx-padding: 3 12;
+    -fx-font-size: 11px;
+    -fx-text-fill: #4338ca;
+}
+.place-desc {
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #4b5563;
+    -fx-line-spacing: 2px;
+}
+.place-access-note {
+    -fx-font-size: 11px;
+    -fx-text-fill: #9ca3af;
+    -fx-font-style: italic;
+}
+
+.catalog-tour-intro {
+    -fx-font-size: 13px;
+    -fx-text-fill: #4b5563;
+}
+
+.tour-stop-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 10;
+    -fx-padding: 12 14;
+}
+
+.tour-stop-badge {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-alignment: center;
+    -fx-background-radius: 16;
+    -fx-padding: 4;
+}
+
+.tour-stop-place {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+
+.tour-stop-meta {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6b7280;
+}
+
+.employee-tour-hint {
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #6b7280;
+}
+
+.chat-scroll {
+    -fx-background-color: #f9fafb;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 10;
+    -fx-padding: 0;
+}
+
+.chat-meta-user, .chat-meta-bot {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6b7280;
+}
+
+.chat-bubble-user {
+    -fx-background-color: #dbeafe;
+    -fx-background-radius: 16 16 4 16;
+    -fx-padding: 10 14;
+    -fx-text-fill: #111827;
+}
+
+.chat-bubble-bot {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1;
+    -fx-border-radius: 16 16 16 4;
+    -fx-background-radius: 16 16 16 4;
+    -fx-padding: 10 14;
+    -fx-text-fill: #111827;
+}

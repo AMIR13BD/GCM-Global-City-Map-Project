@@ -1,0 +1,109 @@
+# GCM assistant brain — plain text chunks. Parser rules:
+# ### title | ticket=true|false | priority=N
+# Keywords: comma-separated phrases (substring match after lowercasing message)
+# (blank line, then paragraph body runs until next ### or EOF)
+#
+# Priority breaks ties after scoring; higher beats lower. ticket=true => staff queue on formal tickets too.
+#
+### greeting | ticket=false | priority=90
+Keywords: hello, hi, hey, howdy, good morning, שלום
+
+Hello! Glad you're here — I'm your GCM assistant.
+
+I answer questions about the catalog, one-time buys and subscriptions (what we support today and what we can't do yet).
+
+How can I help?
+
+### gratitude | ticket=false | priority=70
+Keywords: thank you, thanks, appreciated
+
+You're welcome!
+
+If something still feels unclear about maps or purchases, feel free to ask again or scroll down for a human ticket.
+
+### goodbye | ticket=false | priority=70
+Keywords: bye, goodbye, see you later, good night
+
+Take care — enjoy exploring cities on GCM. Come back anytime.
+
+### bot_identity | ticket=false | priority=75
+Keywords: who are you, what are you, are you ai, chatgpt, real person, bot?
+
+I'm an automated helper for Global City Map (GCM).
+
+I run **on-device** rules + this knowledge file (no ChatGPT/API). I'll still try to answer clearly!
+
+For refunds, mistaken charges or sensitive cases, choose **Submit a support ticket**.
+
+### cheer_smalltalk | ticket=false | priority=55
+Keywords: how are you, how's it going, how do you feel, mood
+
+Doing great — catalogs are loaded and I'm caffeinated enough to unpack subscription rules.
+
+What's on your mind?
+
+### subscription_cancel_no_ui | ticket=true | priority=120
+Keywords: unsubscribe, cancellation, cancel my subscription, stop subscription, end subscription, end my subscription, stop paying, deactivate subscription, turn off renewal, התנתק ממנוי, ביטול מנוי, לבטל מנוי, can i cancel, how do i cancel, how can i cancel, how to cancel, cancel billing
+
+Important detail: **GCM does not have an in‑app cancel button right now.**
+
+A subscription lasts for **the timeframe you chose when subscribing** — access stays on through what you paid for. This prototype won't auto‑charge you again afterward unless you buy or renew manually.
+
+Need a refund / wrong charge / human review? Scroll to **Submit a support ticket** and include username + relevant city/map.
+
+I'll also flag escalations submitted as tickets automatically.
+
+### subscription_overview_after_cancel_topic | ticket=false | priority=65
+Keywords: subscription, subscriptions, subscriber, subscribe, מנוי, renew, renewal, recurring, billed period
+
+Subscriptions bundle **maps + tours + updates while active** — the period is whichever length you chose at checkout.
+
+There is **no self-service cancel/refund wizard** inside the prototype; spelling out "cancel" routes to the blunt policy blob, otherwise open **Submit a support ticket**.
+
+You may see reminders approaching the renewal window — check your purchase history for exact timing.
+
+### purchases_one_time | ticket=false | priority=72
+Keywords: purchase, buying, price, עלות, עלות הרכישה, buy map, רכישה, one-time, one time, תשלום
+
+You can grab things two ways inside GCM:
+
+(1) One-time unlock for a city's map bundle.
+
+(2) Subscription covering the period you chose with ongoing access perks.
+
+Peek at catalog → **Buy maps** inside the logged-in portal for today's numbers.
+
+### maps_catalog_navigation | ticket=false | priority=68
+Keywords: map, maps, atlas, catalogue, catalog, browse, city catalog, landmark, poi, מפה, עיר
+
+Search from **catalog / buyer view** — filter by city names, landmarks, blurbs from the brochure text.
+
+Selecting a pin loads sites + optional tour synopsis + images when present.
+
+Lost? Ask me "purchase" versus "subscription" difference.
+
+### human_needed_breakage | ticket=true | priority=110
+Keywords: broken, crash, freezes, freezes up, glitch,לא עובד, אינו עובד, bug
+
+That sounds miserable — screenshots + exact steps beat guessing.
+
+Paste context into **Submit a support ticket**. We'll loop in ops.
+
+I'll mark these as human-forward internally.
+
+### human_needed_refunds_or_complaints | ticket=true | priority=115
+Keywords: refund, rebates, cashback, החזר, complaint, dissatisfied, furious, התלונה, תלונה, dispute, charge dispute
+
+Finance + feelings both deserve humans.
+
+Lay out date, invoice hints, mistaken city screenshots there — **support ticket**.
+
+### default_soft_close | fallback=true | ticket=false | priority=0
+Keywords:
+
+I focus on browsing/buy experiences for Global City Map.
+
+Try words like catalog, pricing, subscriptions, cancellations, refunds.
+
+When you're stuck emotionally or financially — **always use Submit a support ticket** so teammates see it.
+

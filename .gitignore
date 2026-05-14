@@ -1,0 +1,17 @@
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.class
+
+# Course / local docs (add back if you intend to version them)
+2026-winter-project*.pdf

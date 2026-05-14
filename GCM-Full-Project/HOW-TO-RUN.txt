@@ -1,0 +1,12 @@
+>>> WHAT TO DO <<<
+
+1. Double-click  START.bat
+
+2. A server window opens (keep it open or minimize it). After ~60 sec the GCM app window opens.
+
+3. Employee login: manager@gcm.com / manager1 (MANAGER after migration). Team & roles tab promotes users to CONTENT_MANAGER,
+   AGENT, or EMPLOYEE.
+
+4. You can: Search catalog, see cities and maps, update one-time price for a city. Selecting a city shows an OpenStreetMap map (if coordinates are set).
+
+First time: run setup-database.bat once (enter MySQL password 3–4 times) to create DB, sample data, and city coordinates for maps.
